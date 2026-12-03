@@ -1,0 +1,26 @@
+[project]
+name = "sql-analyst-agent"
+version = "0.1.0"
+description = "Text-to-SQL agent over TPC-H Parquet files, with run logs built for debugging"
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=1.3",
+    "sqlglot>=25",
+    "google-genai>=1.0",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "tpchgen-cli>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["agent"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

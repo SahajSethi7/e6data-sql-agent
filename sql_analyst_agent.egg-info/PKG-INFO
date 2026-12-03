@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: sql-analyst-agent
+Version: 0.1.0
+Summary: Text-to-SQL agent over TPC-H Parquet files, with run logs built for debugging
+Requires-Python: >=3.10
+Requires-Dist: duckdb>=1.3
+Requires-Dist: sqlglot>=25
+Requires-Dist: google-genai>=1.0
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: tpchgen-cli>=1.0

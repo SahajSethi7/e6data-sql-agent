@@ -1,0 +1,6 @@
+duckdb>=1.3
+sqlglot>=25
+google-genai>=1.0
+python-dotenv>=1.0
+pyyaml>=6.0
+tpchgen-cli>=1.0

@@ -1,0 +1,22 @@
+{
+ "eval_id": "20261201-165532_baseline",
+ "model": "gemini-3.5-flash-lite",
+ "config": {
+  "model": "gemini-3.5-flash-lite",
+  "data_dir": "tpch",
+  "log_dir": "logs",
+  "max_steps": 10,
+  "max_total_tokens": 80000,
+  "max_rows_to_model": 20,
+  "max_cell_chars": 80,
+  "max_distinct_to_reveal": 25,
+  "query_timeout_s": 15.0,
+  "llm_rpm": 12,
+  "llm_max_retries": 5,
+  "temperature": null,
+  "thinking_level": null
+ },
+ "config_fingerprint": "7331aa3321",
+ "n_jobs": 33,
+ "workers": 2
+}
